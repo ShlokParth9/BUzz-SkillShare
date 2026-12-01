@@ -1,0 +1,487 @@
+/* =========================================================
+   BUzz - Basic Student CSS (Module 2)
+   ========================================================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2f6;
+    color: #000000;
+    line-height: 1.45;
+}
+
+h1, h2, h3 {
+    font-family: "Times New Roman", Times, serif;
+    color: #000000;
+}
+
+h2 {
+    font-size: 1.45rem;
+    margin-bottom: 4px;
+}
+
+h3 {
+    font-size: 1.15rem;
+    margin-bottom: 4px;
+}
+
+p {
+    color: #111111;
+    margin-bottom: 8px;
+}
+
+/* STICKY HEADER (position: sticky) */
+#top-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #1d4ed8;
+    color: #ffffff;
+    padding: 12px 24px;
+    border-bottom: 2px solid #1e3a8a;
+}
+
+.nav-container {
+    max-width: 1300px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.brand {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+}
+
+.brand h1 {
+    font-family: Arial, sans-serif;
+    color: #ffffff;
+    font-size: 1.55rem;
+}
+
+.subtitle {
+    color: #eff6ff;
+    font-size: 0.88rem;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.9rem;
+    padding: 5px 10px;
+    border: 1px solid #93c5fd;
+    background-color: #2563eb;
+}
+
+.nav-links a:hover {
+    background-color: #1e40af;
+}
+
+/* MAIN CONTAINER */
+.container {
+    max-width: 1300px;
+    margin: 20px auto;
+    padding: 0 24px;
+}
+
+/* INTRO BOX (position: relative & absolute) */
+.intro-box {
+    position: relative;
+    background-color: #ffffff;
+    border: 2px solid #94a3b8;
+    padding: 18px 20px;
+    margin-bottom: 26px;
+}
+
+.project-tag {
+    position: absolute;
+    top: 12px;
+    right: 14px;
+    background-color: #fef08a;
+    color: #000000;
+    border: 1px solid #ca8a04;
+    font-size: 0.78rem;
+    font-weight: bold;
+    padding: 2px 8px;
+}
+
+.intro-box p {
+    margin-top: 6px;
+    margin-bottom: 12px;
+}
+
+.intro-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    padding: 8px 14px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    border: 1px solid #1e3a8a;
+}
+
+.btn-primary {
+    background-color: #2563eb;
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: #1d4ed8;
+}
+
+.btn-secondary {
+    background-color: #e2e8f0;
+    color: #000000;
+    border-color: #475569;
+}
+
+.btn-secondary:hover {
+    background-color: #cbd5e1;
+}
+
+.full-width {
+    width: 100%;
+    text-align: center;
+}
+
+/* SECTIONS */
+.page-section {
+    margin-bottom: 28px;
+}
+
+.section-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.filter-bar {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.filter-bar input,
+.filter-bar select {
+    padding: 7px 10px;
+    border: 1px solid #64748b;
+    background-color: #ffffff;
+    font-size: 0.9rem;
+    color: #000000;
+}
+
+/* FLEXBOX GRID */
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+/* SKILL CARD (position: static) */
+.skill-card {
+    position: static;
+    background-color: #ffffff;
+    border: 2px solid #94a3b8;
+    padding: 14px;
+    flex: 1 1 290px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card-header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #cbd5e1;
+}
+
+.domain-badge {
+    background-color: #dbeafe;
+    color: #000000;
+    border: 1px solid #60a5fa;
+    font-size: 0.78rem;
+    font-weight: bold;
+    padding: 2px 7px;
+}
+
+.level-text {
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: #111111;
+}
+
+/* STUDENT ROW WITH 100px PHOTO AVATAR */
+.student-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.student-avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: top center;
+    border: 2px solid #475569;
+    flex-shrink: 0;
+}
+
+.student-details {
+    min-width: 0;
+}
+
+.student-details h3 {
+    font-family: Arial, sans-serif;
+    font-size: 1.08rem;
+    margin-bottom: 2px;
+}
+
+.student-email {
+    font-size: 0.8rem;
+    color: #111111;
+    margin-bottom: 0;
+    word-break: break-word;
+}
+
+.skill-box {
+    background-color: #f8fafc;
+    border: 1px solid #cbd5e1;
+    padding: 8px 10px;
+    margin-bottom: 10px;
+    font-size: 0.88rem;
+}
+
+.skill-box p {
+    margin-bottom: 3px;
+}
+
+.skill-box p:last-child {
+    margin-bottom: 0;
+}
+
+/* PANEL BOX */
+.panel-box {
+    background-color: #ffffff;
+    border: 2px solid #94a3b8;
+    padding: 16px;
+}
+
+/* FULL-WIDTH TABLE */
+.schedule-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+}
+
+.schedule-table th,
+.schedule-table td {
+    border: 1px solid #475569;
+    padding: 8px 12px;
+    text-align: left;
+    color: #000000;
+}
+
+.schedule-table th {
+    background-color: #dbeafe;
+    font-weight: bold;
+}
+
+.schedule-table tr:nth-child(even) {
+    background-color: #f1f5f9;
+}
+
+/* HOW IT WORKS */
+.how-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.steps-part {
+    flex: 1.5 1 450px;
+}
+
+.steps-list {
+    margin-left: 20px;
+    color: #000000;
+}
+
+.steps-list li {
+    margin-bottom: 6px;
+}
+
+.audio-part {
+    flex: 1 1 280px;
+    max-width: 360px;
+    background-color: #f8fafc;
+    border: 1px solid #64748b;
+    padding: 12px;
+}
+
+.audio-part audio {
+    width: 100%;
+    margin-top: 4px;
+}
+
+.note-text {
+    font-size: 0.82rem;
+    margin-bottom: 4px;
+}
+
+/* FORM */
+.form-row {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.form-group {
+    flex: 1 1 250px;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 12px;
+}
+
+.form-group label {
+    font-size: 0.88rem;
+    font-weight: bold;
+    color: #000000;
+    margin-bottom: 4px;
+}
+
+.form-group input,
+.form-group select {
+    padding: 8px 10px;
+    border: 1px solid #64748b;
+    font-size: 0.92rem;
+    color: #000000;
+    background-color: #ffffff;
+}
+
+.form-message {
+    font-weight: bold;
+    font-size: 0.9rem;
+    min-height: 20px;
+}
+
+.error-text {
+    color: #dc2626;
+}
+
+.success-text {
+    color: #15803d;
+}
+
+/* MODAL */
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 200;
+    padding: 14px;
+}
+
+.hidden {
+    display: none;
+}
+
+.modal-box {
+    position: relative;
+    background-color: #ffffff;
+    border: 2px solid #1e3a8a;
+    padding: 18px;
+    width: 100%;
+    max-width: 400px;
+}
+
+.close-btn {
+    position: absolute;
+    top: 8px;
+    right: 12px;
+    background: none;
+    border: none;
+    font-size: 1.4rem;
+    font-weight: bold;
+    cursor: pointer;
+    color: #000000;
+}
+
+/* FOOTER */
+.site-footer {
+    text-align: center;
+    padding: 16px 24px;
+    background-color: #cbd5e1;
+    border-top: 2px solid #64748b;
+    margin-top: 26px;
+}
+
+.site-footer p {
+    color: #000000;
+    font-size: 0.92rem;
+    margin-bottom: 0;
+}
+
+/* MEDIA QUERIES */
+@media (max-width: 768px) {
+    #top-header,
+    .container,
+    .site-footer {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .project-tag {
+        position: static;
+        display: inline-block;
+        margin-bottom: 8px;
+    }
+
+    .nav-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .audio-part {
+        max-width: 100%;
+    }
+}

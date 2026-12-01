@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BUzz - Our Campus Skill Swap Site</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- STICKY HEADER & NAV -->
+    <header id="top-header">
+        <div class="nav-container">
+            <div class="brand">
+                <h1>BUzz</h1>
+                <span class="subtitle">Our Campus Skill Swap</span>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#overview">Overview</a></li>
+                    <li><a href="#directory">Skill Directory</a></li>
+                    <li><a href="#schedule">Meetup Slots</a></li>
+                    <li><a href="#how-it-works">How It Works</a></li>
+                    <li><a href="#post-skill">Post a Skill</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="container">
+
+        <!-- TAB 1: OVERVIEW -->
+        <section id="overview" class="intro-box">
+            <span class="project-tag">Mini Project</span>
+            <h2>BUzz &mdash; Our Campus Skill Exchange</h2>
+            <p>
+                Hey! This is BUzz, a skill swap website we made for our college project. 
+                We can trade stuff we know with each other on campus like Python, C++, Canva, or guitar without spending money.
+            </p>
+            <div class="intro-buttons">
+                <a href="#directory" class="btn btn-primary">See Skills</a>
+                <a href="#post-skill" class="btn btn-secondary">Post My Skill</a>
+            </div>
+        </section>
+
+        <!-- TAB 2: SKILL DIRECTORY -->
+        <section id="directory" class="page-section">
+            <div class="section-top">
+                <div>
+                    <h2>Skill Directory</h2>
+                    <p>Type a skill or name to search, or pick a category.</p>
+                </div>
+                <div class="filter-bar">
+                    <input type="text" id="searchInput" placeholder="Search skill or name...">
+                    <select id="categoryFilter">
+                        <option value="All">All Categories</option>
+                        <option value="Coding">Coding &amp; Tech</option>
+                        <option value="Design">Design &amp; Media</option>
+                        <option value="Academics">Academics &amp; Math</option>
+                        <option value="Music">Music &amp; Arts</option>
+                    </select>
+                </div>
+            </div>
+
+            <div id="skillsGrid" class="skills-grid"></div>
+        </section>
+
+        <!-- TAB 3: WEEKLY SKILL MEETUP SLOTS -->
+        <section id="schedule" class="page-section">
+            <div class="section-top">
+                <div>
+                    <h2>Weekly Skill Meetup Slots</h2>
+                    <p>When and where we meet up on campus for skill swaps.</p>
+                </div>
+            </div>
+
+            <div class="panel-box">
+                <table class="schedule-table">
+                    <thead>
+                        <tr>
+                            <th>Day</th>
+                            <th>Domain</th>
+                            <th>What We Do</th>
+                            <th>Where</th>
+                            <th>Time</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Monday</td>
+                            <td>Coding &amp; Tech</td>
+                            <td>Python files, loops and C++ doubts</td>
+                            <td>GD room 1 (LRC)</td>
+                            <td>5:00 PM - 6:30 PM</td>
+                        </tr>
+                        <tr>
+                            <td>Wednesday</td>
+                            <td>Design &amp; Media</td>
+                            <td>Canva posters and basic layout help</td>
+                            <td>GD room 2 (LRC)</td>
+                            <td>4:30 PM - 6:00 PM</td>
+                        </tr>
+                        <tr>
+                            <td>Friday</td>
+                            <td>Web Dev &amp; Math</td>
+                            <td>HTML, CSS, JS and maths practice</td>
+                            <td>GD room 3 (LRC)</td>
+                            <td>5:00 PM - 7:00 PM</td>
+                        </tr>
+                        <tr>
+                            <td>Saturday</td>
+                            <td>Music &amp; Arts</td>
+                            <td>Guitar chords, photos and speaking</td>
+                            <td>GD room 4 (LRC)</td>
+                            <td>4:00 PM - 5:30 PM</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- TAB 4: HOW IT WORKS -->
+        <section id="how-it-works" class="page-section">
+            <div class="section-top">
+                <div>
+                    <h2>How BUzz Works</h2>
+                    <p>How to use our site in 3 easy steps.</p>
+                </div>
+            </div>
+
+            <div class="panel-box how-flex">
+                <div class="steps-part">
+                    <ol class="steps-list">
+                        <li>Look at the cards in our directory and find someone teaching what you want to learn.</li>
+                        <li>Click <strong>Request Skill Swap</strong> and write what skill you can give back.</li>
+                        <li>Come to the campus spot in the table above during the meetup time.</li>
+                    </ol>
+                </div>
+
+                <div class="audio-part">
+                    <h3>Audio Tag Demo</h3>
+                    <p class="note-text">HTML5 &lt;audio&gt; player:</p>
+                    <audio controls>
+                        <source src="campus-lofi.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 5: POST A SKILL FORM -->
+        <section id="post-skill" class="page-section">
+            <div class="section-top">
+                <div>
+                    <h2>Post a Skill</h2>
+                    <p>Fill this form to add a new skill card to our page.</p>
+                </div>
+            </div>
+
+            <div class="panel-box">
+                <form id="addSkillForm" novalidate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="studentName">Name *</label>
+                            <input type="text" id="studentName" placeholder="Your name">
+                        </div>
+                        <div class="form-group">
+                            <label for="studentEmail">Email *</label>
+                            <input type="email" id="studentEmail" placeholder="student@example.com">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="skillOffer">Skill I Can Teach *</label>
+                            <input type="text" id="skillOffer" placeholder="e.g., Python basics">
+                        </div>
+                        <div class="form-group">
+                            <label for="skillWant">Skill I Want to Learn *</label>
+                            <input type="text" id="skillWant" placeholder="e.g., Canva or guitar">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="skillCategory">Category *</label>
+                            <select id="skillCategory">
+                                <option value="">-- Select --</option>
+                                <option value="Coding">Coding &amp; Tech</option>
+                                <option value="Design">Design &amp; Media</option>
+                                <option value="Academics">Academics &amp; Math</option>
+                                <option value="Music">Music &amp; Arts</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="experienceLevel">Level</label>
+                            <select id="experienceLevel">
+                                <option value="Beginner Friendly">Beginner Friendly</option>
+                                <option value="Intermediate">Intermediate</option>
+                                <option value="Advanced">Advanced</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <p id="formMessage" class="form-message"></p>
+
+                    <button type="submit" class="btn btn-primary">Add Card</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- SKILL SWAP MODAL -->
+    <div id="swapModal" class="modal-overlay hidden">
+        <div class="modal-box">
+            <button id="closeModalBtn" class="close-btn">&times;</button>
+            <h3>Request Skill Swap</h3>
+            <p id="modalPeerInfo"></p>
+            <form id="swapRequestForm">
+                <div class="form-group">
+                    <label for="requesterName">Your Name *</label>
+                    <input type="text" id="requesterName" placeholder="Enter your name" required>
+                </div>
+                <div class="form-group">
+                    <label for="offeredBack">What You Can Teach Back *</label>
+                    <input type="text" id="offeredBack" placeholder="e.g., HTML and CSS" required>
+                </div>
+                <button type="submit" class="btn btn-primary full-width">Send Swap Request</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>Built by <strong>Abhay Pratap Singh Sengar, Shlok Parth, Abhishek Singh, Arnav Gaur &amp; Abhinav Chauhan</strong></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
